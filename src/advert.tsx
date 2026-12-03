@@ -86,7 +86,7 @@ const TALKS: Talk[] = [
   {
     speaker: "Ben Squire",
     title: "Run More Graph Workloads Without Adding More Operational Complexity",
-    runs: [run(WED, "13:30", "14:00"), run(THU, "10:30", "11:00")],
+    runs: [run(WED, "13:30", "14:00"), run(THU, "10:30", "11:00"), run(THU, "14:30", "15:00")],
     accent: "#f7b955",
   },
 ];
